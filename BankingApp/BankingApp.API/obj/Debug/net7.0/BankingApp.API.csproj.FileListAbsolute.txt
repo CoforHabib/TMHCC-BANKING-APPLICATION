@@ -1,0 +1,7 @@
+C:\Users\Sk.Ahmed\Desktop\TMHCC BANKING APPLICATION\BankingApp\BankingApp.API\obj\Debug\net7.0\BankingApp.API.csproj.AssemblyReference.cache
+C:\Users\Sk.Ahmed\Desktop\TMHCC BANKING APPLICATION\BankingApp\BankingApp.API\obj\Debug\net7.0\BankingApp.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sk.Ahmed\Desktop\TMHCC BANKING APPLICATION\BankingApp\BankingApp.API\obj\Debug\net7.0\BankingApp.API.AssemblyInfoInputs.cache
+C:\Users\Sk.Ahmed\Desktop\TMHCC BANKING APPLICATION\BankingApp\BankingApp.API\obj\Debug\net7.0\BankingApp.API.AssemblyInfo.cs
+C:\Users\Sk.Ahmed\Desktop\TMHCC BANKING APPLICATION\BankingApp\BankingApp.API\obj\Debug\net7.0\BankingApp.API.csproj.CoreCompileInputs.cache
+C:\Users\Sk.Ahmed\Desktop\TMHCC BANKING APPLICATION\BankingApp\BankingApp.API\obj\Debug\net7.0\BankingApp.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Sk.Ahmed\Desktop\TMHCC BANKING APPLICATION\BankingApp\BankingApp.API\obj\Debug\net7.0\BankingApp.API.MvcApplicationPartsAssemblyInfo.cache
